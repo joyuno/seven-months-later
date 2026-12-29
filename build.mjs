@@ -1,6 +1,6 @@
 // 원문 대조 → 정적 페이지 생성. 실행: node build.mjs  (의존성 없음)
 import { readFileSync as read, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs'
-import { compute, scale, won, full, iso, season, google, day } from './src/message.js'
+import { compute, scale, tick, won, full, iso, season, google, day } from './src/message.js'
 import { icon, swap } from './src/icons.js'
 
 const SITE = (process.env.SITE_URL || 'http://localhost:4173').replace(/\/$/, ''), OUT = 'dist', EDITION = '12-27'
@@ -68,7 +68,7 @@ function thread(p) {
 <p class="note" id="note">${wk(b[0])} 주에 ${AI[b[2]][0]}${AI[b[2]][2]} 추천한 ${p.name} 기준. <a href="${gen(b[1])}">GenRank에서 원문 보기</a></p>
 </div></section>`
 }
-const bars = r => { const top = scale(r.months); return r.months.map((x, i) => `<b class="${x.price == null ? 'unknown' : i >= r.months.findIndex(y => y.price != r.months[0].price) && x.price > r.months[0].price ? 'up' : ''}" style="--h:${x.price == null ? 1 : Math.max(.02, x.price / top).toFixed(3)}"><span></span><em>${i == 0 || x.date.getMonth() % 3 == 0 ? x.date.getMonth() + 1 + '월' : ''}</em></b>`).join('') }
+const bars = r => { const top = scale(r.months); return r.months.map((x, i) => `<b class="${x.price == null ? 'unknown' : i >= r.months.findIndex(y => y.price != r.months[0].price) && x.price > r.months[0].price ? 'up' : ''}" style="--h:${x.price == null ? 1 : Math.max(.02, x.price / top).toFixed(3)}"><span></span><em>${tick(r.months, i)}</em></b>`).join('') }
 const bubble = ([a, big, c]) => `<p class="b they">${a}${big ? `<strong>${won(big)}원</strong>${c}` : ''}</p>`
 
 const mini = p => `<span class="mini" aria-hidden="true"><i style="--h:${Math.max(.04, p.a / 50000)}"></i><i class="${p.z ? 'up' : 'unknown'}" style="--h:${p.z ? p.z / 50000 : 1}"></i></span>`

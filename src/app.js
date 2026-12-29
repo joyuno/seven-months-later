@@ -1,4 +1,4 @@
-import { compute, scale, won, day, iso, full, season, ics, google } from './message.js'
+import { compute, scale, tick, won, day, iso, full, season, ics, google } from './message.js'
 const $ = id => document.getElementById(id), root = document.querySelector('.thread'), calm = matchMedia('(prefers-reduced-motion:reduce)')
 const num = id => { const s = $(id).value.replace(/\D/g, ''); return s === '' ? null : +s }
 const wait = ms => new Promise(r => setTimeout(r, ms))
@@ -16,7 +16,7 @@ function chart(r) {
     const b = box.children[i]
     b.className = x.price == null ? 'unknown' : x.price > r.months[0].price ? 'up' : ''
     b.style.setProperty('--h', x.price == null ? 1 : Math.max(.02, x.price / top))
-    b.lastChild.textContent = i == 0 || x.date.getMonth() % 3 == 0 ? x.date.getMonth() + 1 + '월' : ''
+    b.lastChild.textContent = tick(r.months, i)
   })
   $('trip').style.setProperty('--n', n); $('scrub').max = n - 1
 }

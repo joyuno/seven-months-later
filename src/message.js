@@ -47,3 +47,5 @@ export const google = (alarm, w) => {
   const c = iso(alarm).replace(/-/g, '')
   return 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: title(w), dates: `${c}T100000/${c}T103000`, ctz: 'Asia/Seoul' })
 }
+// 막대 아래 달 이름: 분기 첫 달과 첫 막대. 바로 다음이 분기 첫 달이면 겹치므로 첫 막대는 비운다
+export const tick = (months, i) => { const q = k => months[k]?.date.getMonth() % 3 == 0; return q(i) || (i == 0 && !q(1)) ? months[i].date.getMonth() + 1 + '월' : '' }
