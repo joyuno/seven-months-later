@@ -33,7 +33,7 @@ GenRank API → fetch.mjs → extract.mjs → data/날짜.json → build.mjs →
 - `fetch.mjs`: `GET /api/v2/questions/{slug}/results?language=ko&week={일요일}` 로 알뜰폰 질문 5개의 답변을 받습니다. 받은 원문은 `raw/`에만 두고 저장소에 올리지 않습니다.
 - `extract.mjs`: 답변 문장에서 요금을 뽑습니다. 할인 요금, 개월 수, 이후 요금이 이어진 문장에 다 있을 때만 받고, 연 총액이나 포인트처럼 헷갈리는 금액은 버립니다. 빈 답변은 ‘답변 없음’으로 셉니다.
 - `names.json`: 문장에서 뽑은 요금제 이름을 읽기 좋게 고친 이름표입니다. 요금은 들어가지 않고, 이름표가 없는 요금제는 뽑은 이름 그대로 나옵니다.
-- `.github/workflows/weekly.yml`: 매주 일요일 새 답변을 받아 위 과정을 거칩니다. 검사를 통과해야 저장소에 올리고, 올라가면 Vercel이 다시 배포합니다.
+- `.github/workflows/weekly.yml`: 매주 일요일 새 답변을 받아 위 과정을 거칩니다. 검사를 통과해야 저장소에 올리고, 배포는 저장소의 최신 자료로 합니다.
 
 | 질문 | slug |
 |---|---|
