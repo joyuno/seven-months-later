@@ -85,7 +85,7 @@ const lists = (skip) => {
 const page = ({ path, title, desc, h1, slug, body, home }) => {
   const url = SITE + path, og = `${SITE}/og/${slug}.png`
   const html = `<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8"><style>@view-transition{navigation:auto}</style><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${url}"><meta property="og:image" content="${og}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#D3E1EF"><link rel="icon" href="/icon.svg" type="image/svg+xml">

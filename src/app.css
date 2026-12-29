@@ -4,7 +4,6 @@
 --ink:#10203A;--quiet:#3B4C68;--accent:#1C4FC4;--paper:#fff;--rise:#B3261A;--line:#10203A24;
 --ease:cubic-bezier(.2,.8,.2,1);--fast:150ms;--mid:280ms;--travel:700ms}
 [data-season=winter]{--ground:var(--winter)}[data-season=spring]{--ground:var(--spring)}[data-season=summer]{--ground:var(--summer)}[data-season=autumn]{--ground:var(--autumn)}
-@view-transition{navigation:auto}
 *{box-sizing:border-box}html{scrollbar-gutter:stable;interpolate-size:allow-keywords;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.5 'IBM Plex Sans KR',system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 main{max-width:1080px;margin:0 auto;padding:16px 16px 40px}
