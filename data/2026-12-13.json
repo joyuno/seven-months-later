@@ -1,0 +1,334 @@
+{
+ "week": "2026-12-13",
+ "questions": {
+  "telecom-best-general-4": "알뜰폰 요금제 괜찮은 곳 추천해 줘",
+  "telecom-best-general-5": "부모님 쓰실 알뜰폰 어디가 좋아?",
+  "telecom-mvno-best-general-2": "eSIM으로 바로 개통되는 알뜰폰 뭐 있어?",
+  "telecom-mvno-best-general": "고객센터 응대 좋은 알뜰폰 통신사 추천해 줘",
+  "telecom-mvno-transactional-general": "데이터 무제한 알뜰폰 요금제 저렴한 곳 어디야?"
+ },
+ "answers": [
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": [
+    {
+     "p": 20900,
+     "name": "헬로모바일 15GB",
+     "spec": "15GB",
+     "text": [
+      "일반 사용자(하루 1~2GB)는 10~15GB 요금제가 딱 맞고, 헬로모바일 15GB 평생 요금제(월 20,900원)나 KT엠모바일의 동급 요금제가 인기가 많아요."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 8800,
+     "m": 7,
+     "z": 41900,
+     "name": "월 8,800원 요금제",
+     "spec": "100GB",
+     "text": [
+      "월 8,800원으로 소개된 모요의 KT망 100GB 요금제는 7개월 할인 후 월 41,900원입니다."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 990,
+     "m": 7,
+     "z": 33000,
+     "name": "더원모바일 15GB+3Mbps",
+     "spec": "15GB, 이후 3Mbps",
+     "text": [
+      "최저가로 짧게 쓸 거라면: 더원모바일 15GB+3Mbps, 월 990원(7개월) 프로모션이 검색돼요. 다만 이후 월 33,000원이고, 해당 상품은 통화가 100분이라 통화 무제한이 필요하면 조건을 확인해야 해요."
+     ]
+    },
+    {
+     "a": 9900,
+     "m": 12,
+     "z": 30800,
+     "name": "프리티 15GB+3Mbps",
+     "spec": "15GB, 이후 3Mbps",
+     "text": [
+      "자주 갈아타기 싫다면: 프리티 15GB+3Mbps 상품이 월 9,900원(12개월), 이후 30,800원으로 비교돼요."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 3300,
+     "m": 7,
+     "z": 35900,
+     "name": "마블링 월 3,300원",
+     "spec": "이후 3Mbps",
+     "text": [
+      "예를 들어 월 3,300원 요금제는 7개월간 적용되고 이후 월 35,900원으로 오르며, 기본 데이터를 다 쓴 뒤에는 3Mbps 속도로 이용할 수 있습니다."
+     ]
+    },
+    {
+     "a": 8800,
+     "m": 7,
+     "z": 41900,
+     "name": "월 8,800원 요금제",
+     "spec": "",
+     "text": [
+      "모요에서 소개한 8,800원 요금제는 7개월 뒤 월 41,900원, 11,000원 요금제는 월 46,200원, 13,500원 요금제는 월 44,000원으로 오릅니다."
+     ]
+    },
+    {
+     "a": 11000,
+     "m": 7,
+     "z": 46200,
+     "name": "월 11,000원 요금제",
+     "spec": "",
+     "text": [
+      "모요에서 소개한 8,800원 요금제는 7개월 뒤 월 41,900원, 11,000원 요금제는 월 46,200원, 13,500원 요금제는 월 44,000원으로 오릅니다."
+     ]
+    },
+    {
+     "a": 13500,
+     "m": 7,
+     "z": 44000,
+     "name": "월 13,500원 요금제",
+     "spec": "",
+     "text": [
+      "모요에서 소개한 8,800원 요금제는 7개월 뒤 월 41,900원, 11,000원 요금제는 월 46,200원, 13,500원 요금제는 월 44,000원으로 오릅니다."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  }
+ ]
+}

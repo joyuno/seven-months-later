@@ -1,0 +1,18 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "SITE_URL=https://seven-months-later.vercel.app node build.mjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/plan/:slug(theone-11gb|easy-10g|a-mobile-3000|ansim-3000|pindirect-z|unicomz-4-5gb|iyagi-standard)/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/plan/:slug(theone-11gb|easy-10g|a-mobile-3000|ansim-3000|pindirect-z|unicomz-4-5gb|iyagi-standard)",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}

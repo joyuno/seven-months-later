@@ -9,6 +9,6 @@ mkdirSync('raw', { recursive: true })
 for (const q of Q) {
   const r = await fetch(`https://www.genrank.com/api/v2/questions/${q}/results?language=ko&week=${week}`, { headers: { Authorization: `Bearer ${key}` } })
   if (!r.ok) throw new Error(`${q}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`)
-  const j = await r.json(); if (j.week_start != week) throw new Error(`${q}: ${week} 답변이 아직 없습니다 (${j.week_start})`)
+  const j = await r.json(); if (j.week_start != week) { console.error(`${q}: ${week} 답변이 아직 없습니다 (${j.week_start})`); process.exit(2) } // 2 = 아직 없음
   writeFileSync(`raw/r_${week}_${q}.json`, JSON.stringify(j)); console.log(q, j.responses.length + '개, 남은 하루 한도', r.headers.get('x-quota-remaining'))
 }

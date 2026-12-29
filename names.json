@@ -1,0 +1,21 @@
+{
+"3000-7-36300":{"slug": "a-next", "name": "A 넥스트", "spec": "11GB + 매일 2GB, 이후 3Mbps"},
+"3400-7-36300":{"slug": "a-special", "name": "A 스페셜", "spec": "11GB + 매일 2GB, 이후 3Mbps"},
+"11900-7-47300":{"slug": "100gb-11900", "name": "100GB 요금제", "spec": "100GB, 이후 5Mbps"},
+"10-7-24200":{"slug": "tplus-5g-15gb", "name": "5G 티플 가성비", "spec": "티플러스, 15GB·통화 300분"},
+"7700-5-33000":{"slug": "iz-k15gb", "name": "K무한15GB+1Mbps", "spec": "아이즈모바일, 15GB"},
+"32900-6-44900":{"slug": "a-5g-110gb", "name": "A 5G 무제한", "spec": "A모바일, 110GB"},
+"31900-8-48000":{"slug": "c-5g-120gb", "name": "C 5G 무제한 스페셜", "spec": "C유플러스 알뜰, 120GB"},
+"100-7-8700":{"slug": "tplus-10gb", "name": "티플러스 10GB", "spec": "10GB"},
+"7990-6-32990":{"slug": "hello-11gb", "name": "The 착한 데이터 11GB", "spec": "LG헬로비전, 11GB"},
+"990-7-33000":{"slug": "theone-15gb", "name": "더원모바일 15GB+3Mbps", "spec": "15GB·통화 100분"},
+"9900-12-30800":{"slug": "freet-15gb", "name": "프리티 15GB+3Mbps", "spec": "15GB, 이후 3Mbps"},
+"3300-7-35900":{"slug": "marbling-prime", "name": "마블링모바일 프라임", "spec": "매일 2GB 추가, 이후 3Mbps"},
+"8800-7-41900":{"slug": "100gb-8800", "name": "100GB 요금제", "spec": "KT망, 이후 5Mbps"},
+"11000-7-46200":{"slug": "5mbps-11000", "name": "5Mbps 요금제", "spec": "소진 후 5Mbps"},
+"13500-7-44000":{"slug": "5mbps-13500", "name": "5Mbps 요금제", "spec": "소진 후 5Mbps"},
+"18500-7-44000":{"slug": "easy-eg-100gb", "name": "EG 무제한 100GB+5M", "spec": "이지모바일, 100GB"},
+"18900-7-43780":{"slug": "shake-18900", "name": "쉐이크모바일 월 18,900원", "spec": "KT망 LTE"},
+"0-7-20400":{"slug": "iz-7gb", "name": "아이즈모바일 7GB", "spec": "7GB, 이후 1Mbps"},
+"1000-8-13200":{"slug": "smartel-10gb", "name": "스마텔 10GB", "spec": "10GB"}
+}

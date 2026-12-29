@@ -1,0 +1,346 @@
+{
+ "week": "2026-12-27",
+ "questions": {
+  "telecom-best-general-4": "알뜰폰 요금제 괜찮은 곳 추천해 줘",
+  "telecom-best-general-5": "부모님 쓰실 알뜰폰 어디가 좋아?",
+  "telecom-mvno-best-general-2": "eSIM으로 바로 개통되는 알뜰폰 뭐 있어?",
+  "telecom-mvno-best-general": "고객센터 응대 좋은 알뜰폰 통신사 추천해 줘",
+  "telecom-mvno-transactional-general": "데이터 무제한 알뜰폰 요금제 저렴한 곳 어디야?"
+ },
+ "answers": [
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 10,
+     "m": 7,
+     "z": 24200,
+     "name": "티플러스 5G 티플 가성비 15GB/300분",
+     "spec": "15GB",
+     "text": [
+      "티플러스 '5G 티플 가성비 15GB/300분'은 10원 × 7개월 → 이후 24,200원(클리앙 기준 2026년 8월 자료)으로, 할인 기간 이후 금액을 꼭 확인해야 합니다."
+     ]
+    },
+    {
+     "a": 32900,
+     "m": 6,
+     "z": 44900,
+     "name": "A모바일 A 5G 무제한(110GB)",
+     "spec": "110GB",
+     "text": [
+      "A모바일 'A 5G 무제한(110GB)'은 6개월 프로모션 기간 32,900원, 이후 44,900원이고, 테더링은 30GB까지 제공됩니다."
+     ]
+    },
+    {
+     "a": 31900,
+     "m": 8,
+     "z": 48000,
+     "name": "C유플러스 알뜰의 C 5G 무제한 스페셜(120GB)",
+     "spec": "120GB",
+     "text": [
+      "C유플러스 알뜰의 'C 5G 무제한 스페셜(120GB)'은 8개월간 31,900원, 이후 48,000원입니다."
+     ]
+    }
+   ],
+   "steady": [
+    {
+     "p": 20900,
+     "name": "헬로모바일 15GB",
+     "spec": "15GB",
+     "text": [
+      "장기 가입 기준으로는 헬로모바일 15GB 평생 요금제(월 20,900원)가 인기가 많다고 소개되어 있습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "remind": "할인 종료일 알람 맞추기. 7개월이나 12개월 할인 요금제는 기간이 끝나면 정상 요금(2만~4만 원대)으로 자동 전환되므로, 개통 직후 캘린더에 종료 2주 전 알람을 맞춰두고 다른 특가 요금제로 갈아타시는 것을 추천합니다.",
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 7700,
+     "m": 5,
+     "z": 33000,
+     "name": "아이즈모바일 K무한15GB+1Mbps",
+     "spec": "아이즈모바일, 15GB, 이후 1Mbps",
+     "text": [
+      "15GB 이하, 아이즈모바일 K무한15GB+1Mbps, 7,700원, 통화·문자 기본 제공, 부가통화 300분",
+      "예를 들어 아이즈모바일 K무한15GB+1Mbps는 5개월 후 월 33,000원으로 올라갑니다."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 3000,
+     "m": 7,
+     "z": 36300,
+     "name": "KT망",
+     "spec": "11GB + 매일 2GB, 이후 3Mbps",
+     "text": [
+      "최저가 우선: A 넥스트 — SKT망, 월 3,000원, 7개월 뒤 36,300원. 11GB+매일 2GB를 쓰고 나면 최대 3Mbps로 계속 이용하는 방식이에요."
+     ]
+    },
+    {
+     "a": 3400,
+     "m": 7,
+     "z": 36300,
+     "name": "A 스페셜",
+     "spec": "11GB + 매일 2GB, 이후 3Mbps",
+     "text": [
+      "비슷한 대안: A 스페셜 — LG U+망, 월 3,400원, 7개월 뒤 36,300원. 데이터 구성은 11GB+매일 2GB+소진 후 3Mbps예요."
+     ]
+    },
+    {
+     "a": 11900,
+     "m": 7,
+     "z": 47300,
+     "name": "월 11,900원 요금제",
+     "spec": "100GB, 이후 5Mbps",
+     "text": [
+      "데이터를 더 빠르게 많이 쓰면: 100GB 소진 후 5Mbps인 요금제가 월 11,900원, 7개월 뒤 47,300원으로 조회돼요."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": [
+    {
+     "p": 26000,
+     "name": "티플러스 150GB",
+     "spec": "150GB, 이후 5Mbps",
+     "until": "12-31",
+     "text": [
+      "티플러스의 5G 평생 할인 요금제는 월 26,000원에 데이터 150GB를 제공하고, 소진 후에도 최대 5Mbps로 계속 쓸 수 있어요."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  }
+ ]
+}

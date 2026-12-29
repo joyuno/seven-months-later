@@ -11,7 +11,7 @@ a{color:var(--accent)}b{font-weight:700}p{margin:0}ul{list-style:none;margin:0;p
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:6px}
 .i{width:1.2em;height:1.2em;flex:none;vertical-align:-.22em}
 h1{font-size:clamp(25px,6.4vw,38px);line-height:1.28;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance;max-width:17em}
-h1 small{display:block;font-size:16px;font-weight:400;letter-spacing:0;color:var(--quiet);margin-top:4px}
+h1 small{display:block;font-size:16px;line-height:1.5;font-weight:400;letter-spacing:0;color:var(--quiet);margin-top:6px;max-width:42em;text-wrap:pretty}
 h2{font-size:20px;line-height:1.35;margin:0 0 6px}
 .back{display:inline-flex;align-items:center;gap:2px;min-height:44px;margin:-8px 0 0 -6px;padding-right:8px;text-decoration:none;color:var(--ink)}
 .back .i{transition:transform var(--fast) var(--ease)}
@@ -62,6 +62,7 @@ h2{font-size:20px;line-height:1.35;margin:0 0 6px}
 .act :is(button,a):active{transform:scale(.97)}
 .go{background:var(--accent);color:#fff;min-height:54px!important}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two :is(button,a){background:#ffffffa6;color:var(--ink);font-weight:500;font-size:16px}
+.pick-week{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;border-radius:14px;font-weight:700;text-decoration:none}.pick-week[hidden]{display:none}
 .swap{display:grid;place-items:center}.swap .i{grid-area:1/1;transition:opacity var(--fast),transform 220ms var(--ease)}
 .swap .on{opacity:0;transform:scale(.5) rotate(-30deg)}[data-on="1"]>.swap .on{opacity:1;transform:none}[data-on="1"]>.swap .off{opacity:0;transform:scale(.5) rotate(30deg)}
 .swap .on path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 320ms 80ms var(--ease)}[data-on="1"]>.swap .on path{stroke-dashoffset:0}
@@ -86,10 +87,22 @@ details::details-content{height:0;overflow:clip;transition:height var(--mid) var
 .mini{display:flex;align-items:flex-end;gap:2px;width:20px;height:36px;border-bottom:1.5px solid var(--ink)}.mini i{flex:1;height:calc(var(--h)*100%);background:var(--accent);opacity:.55;border-radius:2px 2px 0 0}.mini .up{background:var(--rise);opacity:1}.mini .unknown{background:none;border:1.5px dashed var(--quiet);border-bottom:0;opacity:1}
 .more summary{margin-top:4px}
 .fact p{max-width:34em}.fact b{white-space:nowrap}
+.more-link{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-weight:500}.empty{color:var(--quiet)}
+
+/* 근거: 한 칸이 한 달인 2년 막대. 파랑=할인, 옅은 빨강=오른 요금, 진한 빨강=더 낸 달 */
+.ev{display:grid;gap:40px;max-width:760px;grid-column:1/-1}.ev>*{min-width:0}.ev p{max-width:38em}
+.strip{height:12px;margin:5px 0;border-radius:3px;background:linear-gradient(90deg,var(--accent) calc(var(--m)/24*100%),#E3A79F 0 calc((var(--o) - 1)/24*100%),var(--rise) 0);-webkit-mask:repeating-linear-gradient(90deg,#000 0 calc(100%/24 - 2px),#0000 0 calc(100%/24))}
+.cross .p{align-self:center;min-width:5.2em;font-size:16px}.cross .p span{color:var(--quiet);font-size:14px}
+.ev .note{margin-top:10px}.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}.key span{display:inline-flex;align-items:center;gap:6px}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--quiet)}.dot.end{background:color-mix(in srgb,var(--accent) 48%,#fff);border-color:var(--accent)}.dot.remind{background:var(--rise);border-color:var(--rise);border-radius:3px;rotate:45deg}.dot.none{border-style:dashed;opacity:.6}
+table{width:100%;border-collapse:collapse;margin-top:18px;table-layout:fixed;font-size:14px}caption{text-align:left;font-weight:700;font-size:16px;padding-bottom:4px}
+th{font-weight:400;text-align:left;padding:8px 6px 8px 0;line-height:1.35;vertical-align:middle}thead th{color:var(--quiet);font-size:11px;vertical-align:bottom;overflow-wrap:normal}tr>:first-child{width:34%}tr>:not(:first-child){text-align:center;padding-right:2px}tbody tr{border-top:1px solid var(--line)}tbody a{display:block;padding:4px 0}
 footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--quiet)}footer p{max-width:52em}
 
 @media(hover:hover){.row:is(a):hover{background:#ffffff66}.row:hover .next{transform:translateX(3px)}.back:hover .i{transform:translateX(-3px)}.src:hover{color:var(--accent)}.go:hover{background:#163F9E}.two :is(button,a):hover{background:#fff}}
 @supports(field-sizing:content){.me :is([type=number],.won){width:auto}}
+/* 휴대폰: 알람 버튼을 화면 아래에 붙여 두어 답장을 읽는 동안에도 엄지로 누른다 */
+@media(max-width:899px){.act:not([hidden]){display:contents}.act .go{width:100%;position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));z-index:1;margin:14px 0 8px;box-shadow:0 14px 0 6px var(--ground)}}
 @media(max-width:479px){.next{display:none}.row{gap:10px}}
 @media(max-width:359px){.two{grid-template-columns:1fr}}
 @media(min-width:900px){h1{max-width:none}main{padding:36px 32px 48px}.cols{display:grid;grid-template-columns:440px 1fr;gap:56px;align-items:start}.thread{margin:0;border-radius:20px;overflow:hidden}.now{padding:16px 16px 14px;background:#ffffff59}.lists{padding-top:4px}}

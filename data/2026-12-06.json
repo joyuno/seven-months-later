@@ -1,0 +1,341 @@
+{
+ "week": "2026-12-06",
+ "questions": {
+  "telecom-best-general-4": "알뜰폰 요금제 괜찮은 곳 추천해 줘",
+  "telecom-best-general-5": "부모님 쓰실 알뜰폰 어디가 좋아?",
+  "telecom-mvno-best-general-2": "eSIM으로 바로 개통되는 알뜰폰 뭐 있어?",
+  "telecom-mvno-best-general": "고객센터 응대 좋은 알뜰폰 통신사 추천해 줘",
+  "telecom-mvno-transactional-general": "데이터 무제한 알뜰폰 요금제 저렴한 곳 어디야?"
+ },
+ "answers": [
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": [
+    {
+     "p": 20900,
+     "name": "헬로모바일 15GB",
+     "spec": "15GB",
+     "text": [
+      "일반 사용자(데이터 10~15GB): 헬로모바일의 15GB 평생 요금제(월 20,900원)가 인기 있다고 합니다 (헬로모바일 15GB 평생 요금제(월 20,900원)나 KT엠모바일 동급 요금제가 인기 있어요."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "remind": "단, 할인 기간이 끝나면 정상 요금(2~4만 원대)으로 올라가므로 캘린더에 알람을 맞춰두고 다른 알뜰폰으로 번호이동(일명 '메뚜기')할 분께 추천합니다.",
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 1000,
+     "m": 8,
+     "z": 13200,
+     "name": "스마텔 10GB",
+     "spec": "10GB",
+     "text": [
+      "스마텔 10GB는 월 1,000원으로 8개월간 이용할 수 있지만, 할인 종료 후에는 월 13,200원입니다."
+     ]
+    }
+   ],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-4",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-best-general-5",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general-2",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-best-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": true,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Claude",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 18500,
+     "m": 7,
+     "z": 44000,
+     "name": "이지모바일 EG 무제한 100GB+5M",
+     "spec": "100GB",
+     "text": [
+      "2026년 5월 기준 한 자료에서는 이지모바일 EG 무제한 100GB+5M (KT망, LTE)이 7개월간 월 18,500원이고 이후 44,000원이었습니다."
+     ]
+    },
+    {
+     "a": 18900,
+     "m": 7,
+     "z": 43780,
+     "name": "쉐이크모바일",
+     "spec": "",
+     "text": [
+      "같은 자료에 쉐이크모바일 (KT망, LTE)이 월 18,900원, 7개월 이후 43,780원으로 실려 있습니다."
+     ]
+    },
+    {
+     "a": 7990,
+     "m": 6,
+     "z": 32990,
+     "name": "LG헬로비전 11GB",
+     "spec": "11GB",
+     "text": [
+      "이야기모바일 11GB+2GB/일 요금제는 0원 (4개월) 단기 프로모션이 진행된 적이 있고, LG헬로비전 11GB 요금제는 7,990원 (6개월), 6개월 할인 후 32,990원입니다."
+     ]
+    }
+   ],
+   "steady": [
+    {
+     "p": 38200,
+     "name": "유모바일 100GB",
+     "spec": "100GB",
+     "text": [
+      "U+유모바일 100GB+ 평생할인 (LG U+망, LTE)은 평생 월 38,200원 고정으로 소개됩니다."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "Gemini",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "ChatGPT",
+   "empty": false,
+   "end": true,
+   "offers": [
+    {
+     "a": 0,
+     "m": 7,
+     "z": 20400,
+     "name": "아이즈모바일 7GB",
+     "spec": "7GB, 이후 1Mbps",
+     "text": [
+      "일단 최저가만 찾으면: 아이즈모바일 7GB + 소진 후 1Mbps가 7개월 0원, 이후 월 20,400원으로 나와요."
+     ]
+    }
+   ],
+   "steady": [
+    {
+     "p": 23900,
+     "name": "쉐이크모바일 11GB + 매일 2GB",
+     "spec": "11GB + 매일 2GB, 이후 3Mbps",
+     "text": [
+      "가성비 추천: 쉐이크모바일 11GB + 매일 2GB, 소진 후 3Mbps, 통화 무제한 — 월 23,900원 평생. KT망이고, 영상도 어느 정도 보는 분에게 무난한 선택이에요."
+     ]
+    },
+    {
+     "p": 25900,
+     "name": "쉐이크모바일 100GB",
+     "spec": "100GB, 이후 5Mbps",
+     "text": [
+      "데이터를 아주 많이 쓰면: 쉐이크모바일 100GB + 소진 후 5Mbps, 통화 무제한 — 월 25,900원 평생."
+     ]
+    }
+   ]
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "구글 AI 개요",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI탭",
+   "empty": false,
+   "end": false,
+   "offers": [],
+   "steady": []
+  },
+  {
+   "q": "telecom-mvno-transactional-general",
+   "ai": "네이버 AI 브리핑",
+   "empty": false,
+   "end": true,
+   "offers": [],
+   "steady": []
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "seven-months-later",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test.mjs", "build": "node build.mjs" }
+}

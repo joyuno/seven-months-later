@@ -1,0 +1,40 @@
+# 매주 새 AI 답변을 받아 요금을 뽑고, 검사를 통과하면 저장소에 올린다. 올라가면 Vercel이 다시 배포한다.
+name: weekly
+on:
+  schedule:
+    - cron: '17 6 * * 0' # 일요일 15:17 (한국 시간)
+    - cron: '17 1 * * 1' # 월요일 10:17, 일요일에 답변이 아직 없었을 때
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: week
+        run: |
+          w=$(date -d "$(date +%w) days ago" +%F); echo "week=$w" >> "$GITHUB_OUTPUT"
+          test -f "data/$w.json" && echo "done=1" >> "$GITHUB_OUTPUT" || true
+      - id: fetch
+        if: ${{ !steps.week.outputs.done }}
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          code=0; node fetch.mjs ${{ steps.week.outputs.week }} || code=$?
+          if [ $code = 2 ] && [ "$(date +%u)" = 7 ]; then echo "::notice::이번 주 답변이 아직 없습니다. 월요일에 다시 받습니다"; exit 0; fi
+          [ $code = 0 ] && echo "ok=1" >> "$GITHUB_OUTPUT"; exit $code
+      - if: steps.fetch.outputs.ok
+        run: node extract.mjs ${{ steps.week.outputs.week }} && node test.mjs && node build.mjs
+      - if: steps.fetch.outputs.ok
+        run: pip install -q playwright && playwright install --with-deps chromium-headless-shell > /dev/null && python3 og.py
+      - if: steps.fetch.outputs.ok
+        run: |
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data og && git commit -m "${{ steps.week.outputs.week }} 주 답변 반영" && git push
